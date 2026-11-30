@@ -1,0 +1,602 @@
+[
+  {
+    "nome": "Matemática",
+    "classe": "matematica",
+    "icone": "fa-solid fa-calculator",
+    "professores": "Professor: Romeul",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Durante o primeiro bimestre, estudei o Princípio Fundamental da Contagem e o fatorial. Esses conteúdos estão relacionados à análise e à organização de possibilidades, sendo úteis para resolver problemas que envolvem diferentes combinações.\n\nO Princípio Fundamental da Contagem permite calcular quantas possibilidades existem quando uma situação apresenta etapas com diferentes opções. Por exemplo, quando uma pessoa precisa escolher entre diferentes modelos de produtos, cores ou configurações, é possível utilizar esse princípio para determinar a quantidade de combinações possíveis.\n\nO fatorial representa a multiplicação de um número natural por todos os seus antecessores positivos. Também foi importante compreender casos específicos, como 0! = 1 e 1! = 1, além de aprender a simplificar expressões fatoriais. Esse conhecimento aparece em problemas de contagem, especialmente na organização de elementos e no estudo das permutações.\n\nEsses conteúdos contribuíram para desenvolver o pensamento lógico e mostraram a importância de organizar as informações antes de iniciar um cálculo. Em vez de tentar resolver uma questão de maneira aleatória, é necessário identificar as condições do problema e escolher o procedimento adequado."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Minha participação nas aulas de Matemática ocorreu por meio das anotações, dos exercícios, das atividades individuais e das revisões propostas durante o ano. O Princípio Fundamental da Contagem e o fatorial foram importantes para compreender como calcular possibilidades sem precisar listar todas as opções individualmente."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Um exemplo que ajudou no meu aprendizado foi a escolha entre diferentes modelos de produtos, cores ou configurações: ele mostrou, na prática, como o Princípio Fundamental da Contagem determina a quantidade de combinações possíveis. Esses assuntos mostraram que a organização das informações pode tornar a resolução de um problema mais simples e eficiente."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "O fatorial, com casos como 0! = 1 e 1! = 1, aparece em problemas de contagem, na organização de elementos e nas permutações. No cotidiano e na Informática para Internet, ele ajuda a analisar diferentes combinações e possibilidades antes de resolver um problema, em vez de tentar soluções aleatórias."
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No segundo bimestre, os estudos se concentraram na geometria analítica, que relaciona conceitos da geometria com operações algébricas. Um dos primeiros assuntos foi o plano cartesiano, utilizado para representar pontos por meio de coordenadas. Esse sistema permite localizar posições e analisar relações entre diferentes pontos.\n\nTambém estudei o cálculo da distância entre dois pontos, o ponto médio de um segmento e o baricentro de um triângulo. Esses conceitos permitem determinar medidas e posições a partir de coordenadas. Além disso, foram trabalhados o alinhamento de pontos e o cálculo da área de triângulos utilizando determinantes.\n\nOutro conteúdo importante foi o estudo das retas. Foram abordadas suas equações, seus coeficientes e as formas de representar uma reta no plano. Compreender esses elementos ajuda a analisar a inclinação e a posição das retas e a identificar relações entre elas.\n\nAs atividades envolvendo determinantes e a regra de Sarrus também contribuíram para desenvolver a capacidade de realizar cálculos organizados. Esses assuntos exigiram atenção à posição dos números, à aplicação das regras e à interpretação dos resultados obtidos. A geometria analítica demonstrou que fórmulas matemáticas podem representar situações geométricas e auxiliar na resolução de problemas que envolvem localização, medidas e relações espaciais."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Nas aulas de geometria analítica, os exercícios envolvendo pontos, distâncias e retas exigiram atenção à aplicação das fórmulas e à interpretação das coordenadas. Foi necessário compreender a relação entre os valores apresentados no enunciado e sua representação no plano cartesiano."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "As atividades sobre determinantes e a regra de Sarrus reforçaram a importância de seguir uma sequência de procedimentos, com atenção à posição dos números e à aplicação das regras."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "A geometria analítica pode ser relacionada a recursos digitais que utilizam coordenadas, posições e representações espaciais. Já os determinantes e outros procedimentos matemáticos ajudam a desenvolver a capacidade de seguir regras e analisar relações entre valores."
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No terceiro bimestre, estudei circunferência e matrizes. O conteúdo de circunferência permitiu compreender a relação entre um ponto central, o raio e os pontos que pertencem a essa figura geométrica. Também foi possível perceber a importância das coordenadas e das expressões algébricas para representar formas no plano cartesiano.\n\nAs matrizes foram estudadas como estruturas organizadas em linhas e colunas. Elas permitem representar números e informações de maneira ordenada e realizar operações seguindo regras específicas. Durante as atividades, foi necessário observar a posição de cada elemento, identificar a ordem das matrizes e executar corretamente os cálculos.\n\nAlém da parte conceitual, foram trabalhadas aplicações das matrizes em situações-problema. Isso mostrou que elas não servem apenas para realizar operações matemáticas, mas também podem ser utilizadas para organizar informações e estabelecer relações entre diferentes dados.\n\nEsses conteúdos contribuíram para ampliar minha compreensão sobre a importância da organização e da precisão nos cálculos. Tanto na circunferência quanto nas matrizes, a interpretação correta das informações é essencial para chegar a um resultado adequado."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Os estudos sobre circunferência e matrizes permitiram praticar cálculos e observar como diferentes informações podem ser representadas matematicamente."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "A realização das atividades ajudou a perceber que pequenos erros de organização ou de cálculo podem alterar o resultado final. As situações-problema com matrizes mostraram, na prática, como organizar informações e estabelecer relações entre diferentes dados."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "As matrizes se relacionam com a organização de informações em sistemas computacionais. A lógica matemática contribui para estruturar instruções, identificar condições e elaborar sequências de operações, conhecimentos importantes para compreender como os programas processam dados e executam tarefas."
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No quarto bimestre, foram realizadas atividades envolvendo matrizes, revisão de conteúdos e preparação para avaliações. As listas de exercícios e as situações-problema permitiram retomar conceitos estudados anteriormente e aplicar os procedimentos matemáticos em questões diferentes.\n\nTambém foram desenvolvidas atividades de preparação para o ENEM e de revisão para a avaliação do SESI. Esses exercícios contribuíram para revisar os assuntos, identificar os pontos que precisavam de mais atenção e praticar a interpretação dos enunciados.\n\nOutro trabalho foi a elaboração de um mapa conceitual sobre determinantes. Essa atividade ajudou a organizar as principais informações do conteúdo e a estabelecer relações entre os conceitos. Ao construir um mapa conceitual, é necessário selecionar as ideias mais importantes e apresentá-las de forma clara e organizada.\n\nAs atividades do período reforçaram a importância da revisão constante. Compreendi que aprender Matemática exige mais do que memorizar fórmulas, pois também é necessário entender quando e por que cada procedimento deve ser utilizado."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "As revisões e listas de exercícios foram oportunidades para retomar os conteúdos e reconhecer quais assuntos precisavam ser estudados novamente. Também fizeram parte do período a preparação para o ENEM e a revisão para a avaliação do SESI."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "A elaboração do mapa conceitual sobre determinantes ajudou a selecionar as ideias mais importantes do conteúdo e a apresentá-las de forma clara e organizada, estabelecendo relações entre os conceitos."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Aprender Matemática exige mais do que memorizar fórmulas: é necessário entender quando e por que cada procedimento deve ser utilizado. Considero que continuar praticando é essencial para desenvolver mais segurança e melhorar meu desempenho nas atividades matemáticas."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Linguagens",
+    "classe": "linguagens",
+    "icone": "fa-regular fa-comments",
+    "professores": "Professores: Eslane e Milena",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Linguagens no 1º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 1º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Linguagens no 2º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 2º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Linguagens no 3º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 3º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Linguagens no 4º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 4º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Humanas",
+    "classe": "humanas",
+    "icone": "fa-solid fa-users",
+    "professores": "Professores: Paulo Nobre e Wilson",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No primeiro bimestre, estudei temas relacionados aos direitos humanos, aos direitos das mulheres, à violência política e à Guerra Fria, além de realizar resumos dos capítulos dos livros e cadernos utilizados nas aulas.\n\nOs direitos humanos foram abordados como princípios fundamentais para garantir dignidade, liberdade e igualdade. A atividade sobre a precarização dos direitos das mulheres contribuiu para analisar as desigualdades de gênero e os desafios para garantir condições mais justas na sociedade. Também foi estudada a violência política, que pode prejudicar a democracia e dificultar a participação dos cidadãos nas decisões coletivas.\n\nA Guerra Fria foi um conflito político, ideológico e estratégico que marcou as relações internacionais após a Segunda Guerra Mundial, caracterizado pela rivalidade entre Estados Unidos (capitalismo) e União Soviética (socialismo). Essa disputa envolveu corrida armamentista, competição tecnológica, espionagem e corrida espacial, além de conflitos indiretos em diferentes regiões. O Plano Marshall foi um programa de auxílio econômico dos Estados Unidos para a reconstrução de países europeus, que também ampliou a influência norte-americana na Europa Ocidental."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Minha participação nas aulas de Ciências Humanas ocorreu por meio da leitura dos materiais didáticos, da realização de atividades, da elaboração de resumos e do registro dos principais conceitos. Os estudos sobre violência política e Guerra Fria permitiram conhecer problemas relacionados ao poder, às disputas ideológicas e à organização das sociedades."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "As atividades sobre direitos humanos e direitos das mulheres e a anotação sobre a Guerra Fria contribuíram para refletir sobre a importância da igualdade, do respeito e da garantia de direitos. A elaboração de resumos foi uma parte importante do processo, pois exigiu selecionar as informações principais e apresentá-las de maneira organizada."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Os direitos humanos ajudam a reconhecer situações em que a dignidade e a igualdade são desrespeitadas, e os acontecimentos políticos podem produzir consequências que ultrapassam o período em que ocorrem. Esse conhecimento é útil na convivência com outras pessoas e também nos ambientes digitais, com respeito e igualdade de oportunidades."
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No segundo bimestre, os conteúdos envolveram economia e política no Brasil, evolução industrial, modelos de produção, revoluções industriais e diferentes fontes de energia.\n\nO estudo sobre economia e política brasileira permitiu compreender como as decisões governamentais influenciam a organização econômica e as condições de vida da população. A evolução industrial demonstrou como as transformações tecnológicas modificaram os processos de produção e as relações de trabalho. As revoluções industriais introduziram máquinas, novas fontes de energia e métodos de organização que aumentaram a capacidade produtiva e transformaram a sociedade.\n\nOs modelos de produção foram estudados para compreender como as atividades industriais são organizadas e como a divisão das tarefas influencia o ritmo de trabalho. As anotações sobre os tipos de energia contribuíram para entender a relação entre desenvolvimento econômico, produção industrial e consumo energético."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Os conteúdos sobre economia brasileira, industrialização e modelos de produção contribuíram para compreender mudanças na maneira como as pessoas trabalham, produzem e consomem."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "As anotações sobre energia também permitiram relacionar o desenvolvimento industrial à necessidade de recursos e aos impactos que sua utilização pode causar."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "O estudo das revoluções industriais ajuda a compreender como as inovações tecnológicas modificaram as formas de trabalho, a produção de mercadorias e a comunicação entre as pessoas. O acesso à internet e as oportunidades de formação profissional também podem ser influenciados por fatores econômicos e decisões políticas."
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No terceiro bimestre, os estudos envolveram a Ditadura Civil-Militar no Brasil, período iniciado em 1964 e encerrado em 1985. Esse regime foi marcado pela concentração de poder político, pela restrição de liberdades e pela perseguição a pessoas e grupos que se opunham ao governo.\n\nUm dos assuntos abordados foi o Ato Institucional nº 5 (AI-5), decretado em 1968, que ampliou os poderes do regime, fortaleceu a censura e contribuiu para intensificar as violações de direitos. Outro conteúdo importante foi a relação entre cultura e resistência: a música, a arte e diferentes manifestações culturais serviram como formas de expressão e crítica social, como a Bossa Nova e o Tropicalismo.\n\nTambém foram discutidos aspectos econômicos do regime, como o milagre econômico e as dificuldades posteriores, com o aumento da dívida externa e os efeitos da crise do petróleo. O estudo sobre a Copa do Mundo de 1970 permitiu refletir sobre o uso de acontecimentos esportivos para fortalecer o sentimento nacional e construir uma imagem positiva do governo."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "No terceiro bimestre, estudei a Ditadura Civil-Militar, o AI-5 e a perseguição a opositores políticos, além da relação entre cultura e resistência, com a Bossa Nova e o Tropicalismo, e do uso da Copa do Mundo de 1970 como propaganda política."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "A anotação sobre a Ditadura Civil-Militar e o estudo sobre a Copa de 1970 ajudaram a perceber a relação entre esporte, propaganda política e contexto histórico. A música e a arte, no período, serviram como formas de expressão e de crítica social."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Os acontecimentos do período mostram que o crescimento econômico não elimina necessariamente os problemas sociais e que é importante analisar também a distribuição dos benefícios e os custos das políticas adotadas. Mostram ainda a importância de preservar a democracia e os direitos políticos."
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No quarto bimestre, os estudos envolveram questões relacionadas à sociedade contemporânea, à pressão por produtividade, à cultura do sucesso e às diferentes formas de interpretar problemas sociais.\n\nA discussão sobre a chamada sociedade do cansaço permitiu refletir sobre uma realidade em que muitas pessoas enfrentam cobranças constantes por desempenho, produtividade e resultados. Também foi discutida a cultura do sucesso, que pode valorizar excessivamente a competição e a busca contínua por resultados, o que permite questionar a ideia de que o valor de uma pessoa deve ser medido apenas por sua produtividade ou por suas conquistas materiais.\n\nOutro ponto foi a medicalização de questões sociais, relacionada à tendência de tratar determinados problemas principalmente como questões médicas, mesmo quando também existem fatores sociais, econômicos e culturais envolvidos. Esses conteúdos mostraram que os comportamentos e as dificuldades pessoais podem ser influenciados por condições mais amplas."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "No quarto bimestre, os estudos sobre a sociedade do cansaço, a cultura do sucesso e a medicalização de questões sociais permitiram refletir sobre como as exigências de desempenho influenciam a rotina e a maneira como as pessoas avaliam suas próprias realizações."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "A atividade sobre medicalização reforçou a importância de analisar as causas de uma situação antes de propor soluções, considerando o contexto em que as pessoas estão inseridas."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Esses conteúdos ajudam a analisar criticamente os desafios da vida contemporânea e a buscar explicações que considerem diferentes fatores. Na Informática para Internet, ajudam a compreender melhor as necessidades dos usuários e os impactos das soluções digitais."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Naturezas",
+    "classe": "natureza",
+    "icone": "fa-solid fa-leaf",
+    "professores": "Professores: Marcos Alves, Marcos Cezar e Jeanynne",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No primeiro bimestre, os estudos envolveram conteúdos de Biologia, Química e Física. Em Biologia, foram trabalhados o DNA e o RNA, moléculas importantes para o armazenamento e a utilização das informações genéticas. Também estudei a síntese proteica, processo pelo qual as informações presentes no material genético participam da produção de proteínas necessárias ao funcionamento dos organismos. A divisão celular também foi estudada, permitindo conhecer como as células se multiplicam e como esse processo participa do crescimento, da renovação dos tecidos e da reprodução.\n\nEm Química, foram abordadas as ligações químicas e as interações intermoleculares. As ligações covalentes envolvem o compartilhamento de elétrons entre átomos, enquanto as interações intermoleculares ajudam a explicar a atração entre moléculas. Entre os conteúdos trabalhados estavam a interação íon-dipolo, a ligação de hidrogênio e as interações dipolo-dipolo.\n\nEm Física, estudei carga elétrica e campo elétrico, conteúdos relacionados às propriedades das cargas e às interações elétricas. Também foram realizadas atividades sobre radioatividade, que permitiram estudar fenômenos relacionados à transformação dos núcleos atômicos e à emissão de radiação.\n\nA pesquisa sobre recursos hídricos complementou os estudos ao abordar a importância da água para os seres vivos e para a sociedade."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Minha participação nas aulas de Ciências da Natureza envolveu a realização de anotações, exercícios, pesquisas e atividades de organização dos conteúdos. Os conteúdos sobre DNA, RNA e síntese proteica exigiram atenção para compreender a relação entre as informações genéticas e o funcionamento das células, e os estudos sobre divisão celular permitiram aprofundar o conhecimento sobre os processos biológicos."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Nas aulas de Química, as atividades sobre ligações químicas e interações intermoleculares ajudaram a entender que as substâncias apresentam propriedades relacionadas à maneira como seus átomos e moléculas interagem. A pesquisa sobre recursos hídricos permitiu relacionar os conteúdos escolares a uma questão ambiental."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Em Física, os estudos sobre carga elétrica e campo elétrico ajudaram a compreender conceitos presentes no funcionamento de diversos equipamentos. A pesquisa sobre recursos hídricos mostrou a necessidade de utilizar os recursos naturais de forma responsável no dia a dia."
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No segundo bimestre, os estudos de Biologia incluíram reprodução, genes e características hereditárias. Esses conteúdos ajudaram a compreender como as informações genéticas estão relacionadas às características dos organismos e como podem ser transmitidas entre gerações. Também foram trabalhados o sistema sanguíneo ABO e o fator Rh, importantes para avaliar a compatibilidade do sangue em situações médicas.\n\nEm Física, foram estudados os capacitores de placas paralelas, dispositivos capazes de armazenar cargas elétricas e energia em um campo elétrico.\n\nOutro tema importante foi o estudo dos combustíveis fósseis. Foram analisadas suas características, sua utilização como fontes de energia e algumas consequências ambientais relacionadas à sua extração e ao seu consumo. A segurança elétrica também fez parte dos estudos, com anotações e um mapa mental sobre a utilização responsável da eletricidade e a prevenção de riscos."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "No segundo bimestre, os estudos de reprodução, genes e características hereditárias, do sistema sanguíneo ABO e do fator Rh ajudaram a entender como as informações genéticas são transmitidas e por que os tipos sanguíneos importam em situações médicas."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "A atividade sobre o sistema ABO, as anotações sobre capacitores e o mapa mental sobre combustíveis fósseis foram importantes para organizar as informações. O mapa mental ajudou a reunir conceitos sobre energia e seus impactos."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "O conteúdo sobre segurança elétrica mostrou que compreender os princípios elétricos também é importante para a segurança no cotidiano. Já os combustíveis fósseis permitem refletir sobre os desafios energéticos da sociedade e as consequências ambientais do seu consumo."
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No terceiro bimestre, foram estudados temas relacionados à biotecnologia e à engenharia elétrica. A biotecnologia utiliza conhecimentos científicos e ferramentas tecnológicas para desenvolver aplicações que envolvem organismos vivos, células ou componentes biológicos. Suas aplicações podem estar presentes em áreas como saúde, agricultura, indústria e pesquisa científica.\n\nA engenharia elétrica está relacionada ao estudo, ao desenvolvimento e à aplicação de sistemas e equipamentos que utilizam eletricidade. Esse campo envolve conhecimentos sobre circuitos, energia, dispositivos elétricos e diferentes formas de utilização da corrente elétrica.\n\nO estudo desses assuntos permitiu reconhecer que a ciência e a tecnologia se desenvolvem em conjunto e que os conhecimentos de diferentes áreas podem ser aplicados para solucionar problemas."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "No terceiro bimestre, os temas de biotecnologia e de engenharia elétrica mostraram como a ciência e a tecnologia se desenvolvem em conjunto, com aplicações em áreas como saúde, agricultura, indústria e pesquisa científica."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "A participação nas atividades contribuiu para ampliar minha compreensão dos temas e para perceber a importância de manter as anotações organizadas, que funcionam como base de consulta para revisar os assuntos estudados."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "A biotecnologia mostra como conhecimentos científicos podem solucionar problemas reais. Ela também se conecta à informática por meio da bioinformática, que utiliza ferramentas computacionais para organizar, processar e analisar informações biológicas."
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "No quarto bimestre, o conteúdo estudado envolveu os transformadores elétricos. Esses dispositivos são utilizados em sistemas de corrente alternada para aumentar ou diminuir a tensão elétrica, de acordo com a necessidade de cada aplicação.\n\nCompreender o funcionamento dos transformadores ajuda a explicar parte do processo de distribuição de energia elétrica, desde sua geração até sua utilização em diferentes locais. O tema também permite perceber como os princípios estudados em Física estão presentes em sistemas que fazem parte da infraestrutura das cidades e das atividades cotidianas.\n\nEsse conteúdo reforçou a importância de compreender as características dos equipamentos elétricos e a função que desempenham nos sistemas de energia."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "No quarto bimestre, estudei os transformadores elétricos, dispositivos de sistemas de corrente alternada que aumentam ou diminuem a tensão elétrica."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Para continuar avançando, é importante revisar os conteúdos e procurar compreender a aplicação dos conceitos em situações práticas. As anotações e os mapas mentais feitos ao longo do ano ajudaram nessa revisão."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Os transformadores ajudam a explicar parte da distribuição de energia elétrica até sua utilização em diferentes locais. Esse conhecimento mostra que os conhecimentos científicos explicam tecnologias que muitas vezes são usadas sem que se conheça seu funcionamento."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "nome": "Informática",
+    "classe": "informatica",
+    "icone": "fa-solid fa-laptop-code",
+    "professores": "Professores: Carlos Wilton e Kleber",
+    "bimestres": {
+      "1": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Informática no 1º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 1º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ],
+      "2": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Informática no 2º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 2º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ],
+      "3": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Informática no 3º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 3º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ],
+      "4": [
+        {
+          "titulo": "Fundamentos Teóricos",
+          "perguntas": [
+            {
+              "pergunta": "Resuma as principais teorias, conceitos e metodologias aprendidas.",
+              "resposta": "Escreva aqui o que você aprendeu em Informática no 4º bimestre: teorias, conceitos e metodologias."
+            }
+          ]
+        },
+        {
+          "titulo": "Participação em Sala de Aula",
+          "perguntas": [
+            {
+              "pergunta": "Resuma os principais temas discutidos em sala de aula. O que mais chamou sua atenção?",
+              "resposta": "Escreva aqui os temas discutidos em aula no 4º bimestre e o que mais chamou sua atenção."
+            },
+            {
+              "pergunta": "Mencione alguma atividade, discussão ou exemplo apresentado pelo professor ou colegas que tenha ajudado no seu aprendizado.",
+              "resposta": "Escreva aqui uma atividade, discussão ou exemplo (do professor ou de colegas) que ajudou no seu aprendizado."
+            },
+            {
+              "pergunta": "Explique um conceito aprendido e como ele pode ser aplicado no seu cotidiano.",
+              "resposta": "Escreva aqui um conceito que você aprendeu e como ele pode ser aplicado no seu cotidiano."
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

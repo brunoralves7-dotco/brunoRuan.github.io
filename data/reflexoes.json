@@ -1,0 +1,41 @@
+[
+  {
+    "titulo": "Reflexão Crítica",
+    "itens": [
+      {
+        "rotulo": "Aprendizado Acadêmico",
+        "texto": "Ao longo do ano, compreendi que a Matemática exige dedicação, prática e atenção aos detalhes, que as Ciências da Natureza pedem formas variadas de estudo e que as Ciências Humanas exigem mais do que memorizar definições: é preciso interpretar as informações, relacionar acontecimentos e reconhecer que os problemas podem ter várias causas."
+      },
+      {
+        "rotulo": "Aplicação Prática",
+        "texto": "As atividades me ajudaram a interpretar enunciados, organizar dados e analisar resultados. Percebi também que os conhecimentos científicos estão ligados ao cotidiano: a eletricidade ajuda a entender equipamentos, enquanto os recursos hídricos e os combustíveis fósseis permitem refletir sobre questões ambientais."
+      },
+      {
+        "rotulo": "Melhorias Necessárias",
+        "texto": "Pretendo manter uma rotina de revisão e resolver exercícios com frequência, conferir meus cálculos, buscar explicações adicionais quando um conceito não estiver claro, melhorar minha interpretação de textos e explicar os assuntos com minhas próprias palavras."
+      },
+      {
+        "rotulo": "Sugestão Adicional",
+        "texto": "Entendo que as dificuldades fazem parte do processo de aprendizagem e podem servir como ponto de partida para melhorar. Ao continuar praticando e buscando compreender os conceitos, posso desenvolver mais autonomia e confiança."
+      }
+    ]
+  },
+  {
+    "titulo": "Conexões Interdisciplinares",
+    "itens": [
+      {
+        "rotulo": "Relações Interdisciplinares",
+        "texto": "A Matemática se conecta à Informática para Internet pelo raciocínio lógico, pela organização de dados e pela resolução de problemas (contagem, matrizes e coordenadas). A Física, a Química e a Biologia ajudam a entender os princípios elétricos dos equipamentos, as propriedades dos materiais e a bioinformática. As Ciências Humanas mostram que a tecnologia é criada em contextos sociais, econômicos e culturais. O projeto NeuroFlow reuniu tudo isso ao unir tecnologia e uma necessidade humana: criar uma ferramenta para pessoas com TDAH."
+      }
+    ]
+  },
+  {
+    "titulo": "Aprendizados da Escola para a Vida",
+    "itens": [
+      {
+        "rotulo": "Reflexão sobre Experiências",
+        "texto": "Aprendi que muitos fenômenos do cotidiano podem ser explicados por princípios científicos e que muitos acontecimentos atuais estão ligados a processos históricos. Também percebi a importância de respeitar as diferenças, valorizar a igualdade de direitos e analisar informações de maneira crítica. Levo da escola a compreensão de que a formação profissional envolve responsabilidade social, capacidade de análise e respeito aos outros, e pretendo usar o que aprendi para contribuir de maneira positiva nos ambientes em que estiver."
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "nome": "Mostra Tecnológica",
+    "classe": "tecnologia",
+    "icone": "fa-solid fa-microchip",
+    "descricao": "Evento dedicado à apresentação de projetos de tecnologia, programação, robótica e inovação desenvolvidos pelos alunos.",
+    "pergunta": "Descreva atividades práticas, trabalhos e pesquisas realizadas.",
+    "atuacao": "Participei da Mostra Tecnológica com o NeuroFlow, um site/aplicação voltado a pessoas com TDAH, desenvolvido pelo Grupo 1.\n\nO desenvolvimento de um site exige planejamento e organização, habilidades que também são fortalecidas pelo estudo da Matemática. O projeto me mostrou como a tecnologia pode ser utilizada para abordar uma necessidade humana e a importância de considerar diferentes usuários ao pensar em soluções digitais, relacionando o conhecimento técnico a questões de inclusão e responsabilidade social.",
+    "evidencias": [
+      {
+        "imagem": "assets/neuroflow.webp",
+        "legenda": "Slide de apresentação do NeuroFlow, aplicação para pessoas com TDAH (Grupo 1)."
+      }
+    ]
+  },
+  {
+    "nome": "Festival de Arte e Cultura",
+    "classe": "festival",
+    "icone": "fa-solid fa-palette",
+    "descricao": "Celebração da criatividade com apresentações, curta-metragem, artísticas, música, dança, teatro, literatura e exposições culturais.",
+    "pergunta": "Descreva atividades práticas, trabalhos e pesquisas realizadas.",
+    "atuacao": "Escreva aqui o seu papel neste projeto: o que você fez, quais foram suas responsabilidades e o que aprendeu.",
+    "evidencias": [
+      {
+        "imagem": null,
+        "legenda": "Descreva aqui a imagem 1."
+      },
+      {
+        "imagem": null,
+        "legenda": "Descreva aqui a imagem 2."
+      },
+      {
+        "imagem": null,
+        "legenda": "Descreva aqui a imagem 3."
+      }
+    ]
+  }
+]
